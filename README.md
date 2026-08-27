@@ -12,12 +12,12 @@
 
 Cybersecurity student focused on ethical hacking, pentesting, and Python backend development. Usually found setting up Kali Linux labs or fine-tuning custom desktop wallpapers 🐸. Always open to collaborating on open-source projects!
 
-🔭 &nbsp;I'm currently working on **Building web applications with Flask and practicing penetration testing labs in Kali Linux 🛠️**  
-🌱 &nbsp;I'm currently learning **Python for ethical hacking, backend development, and network analysis with Wireshark 🐍**  
-👯 &nbsp;I'm looking to collaborate on **Open-source cybersecurity tools, Python scripts, or cool web development projects 💻**  
-🤔 &nbsp;I'm looking for help with **Advanced network socket scripting and learning how to custom-code scalable backends 🎯**  
-💬 &nbsp;Ask me about **Annoying bash scripts, setting up virtual lab environments, or desktop setups 🧪**  
-⚡ &nbsp;Fun fact: **I’ll still spend three hours making custom 1920x1080 wallpapers for my desktop 🐸✨**
+🔭 &nbsp;I'm currently working on : **Building web applications with Flask and practicing penetration testing labs in Kali Linux 🛠️**  
+🌱 &nbsp;I'm currently learning : **Python for ethical hacking, backend development, and network analysis with Wireshark 🐍**  
+👯 &nbsp;I'm looking to collaborate on : **Open-source cybersecurity tools, Python scripts, or cool web development projects 💻**  
+🤔 &nbsp;I'm looking for help with : **Advanced network socket scripting and learning how to custom-code scalable backends 🎯**  
+💬 &nbsp;Ask me about : **Annoying bash scripts, setting up virtual lab environments, or desktop setups 🧪**  
+⚡ &nbsp;Fun fact : **I’ll still spend three hours making custom weird wallpapers for my desktop 🐸✨**
 
 ### 🛠️ Tech Stack
 
