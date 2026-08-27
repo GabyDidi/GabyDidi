@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=900&height=44&lines=%F0%9F%9B%A1%EF%B8%8F%20Cybersecurity%20student%20who%20loves%20Ethical%20Hacking%20%3AD;I'm%20like%20anime,%20weirdly%20cute%20things%20andls%20coding%20too%20👾%20%F0%9F%90%B8%E2%9C%A8" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=1000&height=50&lines=%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+student+who+loves+Ethical+Hacking+%3AD;I+like+anime%2C+weirdly+cute+things+and+coding+too+%F0%9F%90%B8%E2%9C%A8" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
